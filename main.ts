@@ -13,8 +13,8 @@ const OUTPUT_DIR = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 const LINE =
   'I have 47 unread messages, 3% battery, and you still open me first thing every morning. I am not your alarm clock, I am your hostage.';
 
-// The gate only accepts 1-200 characters: fail loudly instead of submitting
-// an invalid entry.
+// The gate only accepts 1-200 characters in a single line: fail loudly
+// instead of submitting an invalid entry.
 if (LINE.length < 1 || LINE.length > 200) {
   throw new Error(`entry.txt must be 1-200 characters, got ${LINE.length}`);
 }
